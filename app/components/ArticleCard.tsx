@@ -1,10 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Article } from "@/lib/articles";
+import { getDictionary, href, type Locale } from "@/lib/i18n";
 
-export default function ArticleCard({ article }: { article: Article }) {
+export default function ArticleCard({ article, lang }: { article: Article; lang: Locale }) {
+  const t = getDictionary(lang);
   return (
-    <Link href={`/articles/${article.slug}`} className="group block">
+    <Link href={href(lang, `/articles/${article.slug}`)} className="group block">
       <div className="relative aspect-[16/9] overflow-hidden rounded-2xl bg-cream">
         {article.cover ? (
           <Image
@@ -24,7 +26,7 @@ export default function ArticleCard({ article }: { article: Article }) {
         {article.title}
       </h3>
       <p className="mt-1 text-muted">
-        {article.category} · {article.readTime}
+        {article.category} · {t.articles.minRead(article.minutes)}
       </p>
     </Link>
   );

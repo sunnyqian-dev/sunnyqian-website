@@ -8,16 +8,11 @@ export type Video = {
 
 export const videos: Video[] = [
   {
-    title: "Term vs. Whole Life Insurance — Explained Simply",
-    url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
-    date: "2026-11-20",
-    description: "The key differences, and how to think about which fits your family.",
-  },
-  {
-    title: "3 Questions to Ask Before Buying Any Policy",
-    url: "https://youtu.be/dQw4w9WgXcQ",
-    date: "2026-11-05",
-  },
+    title: "Naming Your Child as Life Insurance Beneficiary in BC? Don't Forget This Step",
+    url: "https://www.youtube.com/shorts/tZER7nE30zE",
+    date: "2026-12-07",
+    description: "Trustee is very important when you name your child as a beneficiary.",
+  }
 ];
 
 export function youtubeId(url: string) {

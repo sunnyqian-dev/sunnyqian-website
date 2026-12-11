@@ -19,6 +19,8 @@ Most people name a beneficiary once and never look at it again. But life moves o
 
 Your beneficiary designation usually **overrides your will**. If an ex-spouse is still named, they may receive the payout — regardless of what your will says.
 
+One thing to know: in BC, a divorce does **not** automatically cancel an ex-spouse's beneficiary designation. A will *can* change a beneficiary designation, but only if it clearly refers to the insurance. When it does, the more recent document generally takes priority. The simplest and most reliable step is still to update the beneficiary form with your insurer directly.
+
 > A five-minute review today can prevent years of complications for the people you love.
 
 ## What to do next
@@ -27,4 +29,6 @@ Your beneficiary designation usually **overrides your will**. If an ex-spouse is
 2. Check primary *and* contingent beneficiaries.
 3. Update the form and keep a copy.
 
-Have questions about your own situation? [Get in touch](/contact).
+Have questions about your own situation? [Get in touch](/en/contact).
+
+*This article is general information only and is not legal or tax advice. Please consult a professional about your own situation.*

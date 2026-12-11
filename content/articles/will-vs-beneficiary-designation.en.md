@@ -41,13 +41,9 @@ In the end, the court found the will valid, and the payout was awarded to his si
 
 Still, it's hard not to feel it was a shame. His sister did receive the money, but only after a long stretch of court process, waiting for a ruling, and legal fees, at a real cost in time, energy and emotion.
 
-## Takeaway
-
 A lot of family trouble doesn't come from a lack of love. Life just moves fast, and small details that seem unimportant get put off.
 
 Marriage, divorce, a new baby, a change in who's caring for whom: when life takes a turn, **take a moment to check and update the beneficiary with your insurance company.** A dispute that could otherwise end up in court can often be settled smoothly in a few days.
-
-If you have questions about the beneficiary setup on your own policy, [get in touch](/en/contact) and we can review it together.
 
 — Sunny
 
