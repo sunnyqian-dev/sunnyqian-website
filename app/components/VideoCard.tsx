@@ -1,14 +1,15 @@
 import { youtubeId, type Video } from "@/lib/videos";
+import type { Locale } from "@/lib/i18n";
 
-export default function VideoCard({ video }: { video: Video }) {
+export default function VideoCard({ video, lang }: { video: Video; lang: Locale }) {
   const id = youtubeId(video.url);
   return (
     <a href={video.url} target="_blank" rel="noopener noreferrer" className="group block">
-      <div className="relative aspect-video overflow-hidden rounded-2xl bg-cream">
+      <div className="relative aspect-[9/16] overflow-hidden rounded-2xl bg-cream">
         {id && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`}
+            src={`https://i.ytimg.com/vi/${id}/oardefault.jpg`}
             alt=""
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -20,10 +21,10 @@ export default function VideoCard({ video }: { video: Video }) {
           </span>
         </span>
       </div>
-      <h3 className="mt-4 text-lg font-semibold leading-snug group-hover:text-accent transition-colors">
-        {video.title}
+      <h3 className="mt-3 text-base font-semibold leading-snug group-hover:text-accent transition-colors">
+        {video.title[lang]}
       </h3>
-      {video.description && <p className="mt-1 text-muted">{video.description}</p>}
+      {video.description && <p className="mt-1 line-clamp-2 text-sm text-muted">{video.description[lang]}</p>}
     </a>
   );
 }

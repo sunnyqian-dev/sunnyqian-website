@@ -93,7 +93,13 @@ export function getArticle(slug: string, lang: Locale) {
 }
 
 export function renderMarkdown(md: string) {
-  return marked.parse(md, { async: false }) as string;
+  const html = marked.parse(md, { async: false }) as string;
+  // Wrap tables so wide ones scroll horizontally on small screens.
+  return html
+    // Open external links in a new tab so readers don't leave the article.
+    .replace(/<a href="(https?:\/\/[^"]*)"/g, '<a href="$1" target="_blank" rel="noopener noreferrer"')
+    .replace(/<table>/g, '<div class="table-wrap"><table>')
+    .replace(/<\/table>/g, "</table></div>");
 }
 
 export function formatDate(date: string, lang: Locale = "en") {

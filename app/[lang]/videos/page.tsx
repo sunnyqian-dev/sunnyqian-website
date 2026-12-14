@@ -24,8 +24,8 @@ export default async function VideosPage({ params }: PageProps<"/[lang]/videos">
           {t.subscribe}
         </a>
       </div>
-      <div className="grid gap-x-4 gap-y-12 md:grid-cols-3">
-        {sortedVideos().map((v) => <VideoCard key={v.url} video={v} />)}
+      <div className="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4">
+        {sortedVideos().map((v) => <VideoCard key={v.url} video={v} lang={lang} />)}
       </div>
     </section>
   );

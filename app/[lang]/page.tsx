@@ -13,7 +13,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
   if (!hasLocale(lang)) notFound();
   const t = getDictionary(lang);
   const articles = getAllArticles(lang).slice(0, 4);
-  const videos = sortedVideos().slice(0, 3);
+  const videos = sortedVideos().slice(0, 4);
 
   return (
     <>
@@ -53,8 +53,8 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <SectionHeading title={t.home.videos} eyebrow={t.home.videosEyebrow} />
             <Link href={href(lang, "/videos")} className="mb-6 shrink-0 text-accent hover:underline">{t.home.allVideos}</Link>
           </div>
-          <div className="grid gap-x-4 gap-y-10 md:grid-cols-3">
-            {videos.map((v) => <VideoCard key={v.url} video={v} />)}
+          <div className="grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4">
+            {videos.map((v) => <VideoCard key={v.url} video={v} lang={lang} />)}
           </div>
         </section>
       )}
