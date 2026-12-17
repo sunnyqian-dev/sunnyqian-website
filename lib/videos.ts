@@ -13,6 +13,18 @@ export type Video = {
 export const videos: Video[] = [
   {
     title: {
+      zh: "离婚时勾了不可撤销受益人，再婚后保单还能改吗？",
+      en: "You Named Your Ex an Irrevocable Beneficiary. Can You Change It After You Remarry?",
+    },
+    url: "https://www.youtube.com/shorts/TRhINTlhqxQ",
+    date: "2026-12-17",
+    description: {
+      zh: "离婚时把前任设为不可撤销受益人，再婚后改受益人、退保、抵押保单，都要先拿到对方的书面同意。",
+      en: "Name your ex as an irrevocable beneficiary at divorce, and changing it, surrendering or pledging the policy after you remarry all need their written consent.",
+    },
+  },
+  {
+    title: {
       zh: "保费是你交的，保单却不归你？",
       en: "You Paid the Premiums, but the Policy Isn't Yours?",
     },

@@ -9,7 +9,9 @@ export default function VideoCard({ video, lang }: { video: Video; lang: Locale 
         {id && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={`https://i.ytimg.com/vi/${id}/oardefault.jpg`}
+            // maxresdefault follows the cover set in YouTube (the vertical oar* images don't
+            // update when the cover changes); object-cover crops its center to the 9:16 Short.
+            src={`https://i.ytimg.com/vi/${id}/maxresdefault.jpg`}
             alt=""
             loading="lazy"
             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
